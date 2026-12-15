@@ -13,4 +13,22 @@
   "searchBaseUrl": "https://animexin.dev/?s=%s",
   "scriptUrl": "https://raw.githubusercontent.com/rajghoshvns-tech/my-anymex-extensions/main/animexin.js",
   "type": "anime"
+{
+  "sourceName": "AnimeXin Fixed",
+  "author": {
+    "name": "rajghoshvns-tech",
+    "icon": "https://animexin.dev"
+  },
+  "iconUrl": "https://animexin.dev",
+  "version": "1.0.2",
+  "language": "English",
+  "streamType": "HLS",
+  "quality": "1080p",
+  "baseUrl": "https://animexin.dev",
+  "searchBaseUrl": "https://animexin.dev",
+  "scriptUrl": "https://githubusercontent.com",
+  "type": "anime",
+  "asyncJS": true,
+  "streamAsyncJS": true,
+  "softsub": false
 }
