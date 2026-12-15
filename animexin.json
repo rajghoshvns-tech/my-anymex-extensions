@@ -1,0 +1,16 @@
+{
+  "sourceName": "AnimeXin Fixed",
+  "author": {
+    "name": "Custom",
+    "icon": "https://animexin.dev"
+  },
+  "iconUrl": "https://animexin.dev",
+  "version": "1.0.1",
+  "language": "English",
+  "streamType": "HLS",
+  "quality": "1080p",
+  "baseUrl": "https://animexin.dev",
+  "searchBaseUrl": "https://animexin.dev",
+  "scriptUrl": "https://githubusercontent.com",
+  "type": "anime"
+}
