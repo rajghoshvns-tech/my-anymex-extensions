@@ -12,7 +12,7 @@
   "baseUrl": "https://animexin.dev",
   "searchBaseUrl": "https://animexin.dev/?s=%s",
   "scriptUrl": "https://raw.githubusercontent.com/rajghoshvns-tech/my-anymex-extensions/main/animexin.js",
-  "type": "anime"
+  "type": "anime",
   "asyncJS": true,
   "streamAsyncJS": true,
   "softsub": false
