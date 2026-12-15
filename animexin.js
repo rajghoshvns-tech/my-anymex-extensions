@@ -1,7 +1,7 @@
 async function searchResults(keyword) {
     try {
         const encoded = encodeURIComponent(keyword);
-        const res = await soraFetch(`https://animexin.dev{encoded}`);
+        const res = await soraFetch(`https://animexin.dev/?s=${encoded}`);
         const html = await res.text();
         const results = [];
 
